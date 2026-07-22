@@ -225,6 +225,7 @@
 #define OPT_OS_RTX4       7  ///< Keil RTX 4
 #define OPT_OS_ZEPHYR     8  ///< Zephyr
 #define OPT_OS_THREADX    9  ///< ThreadX
+#define OPT_OS_RTEMS     10  ///< RTEMS
 
 //--------------------------------------------------------------------+
 // Mode and Speed
